@@ -8,12 +8,12 @@
 
 ## [Version 6]
 
-- **[GitHub Features and Actions](https://github.com/TomasMcG/quiz-app/releases/tag/v6.0):**
+- **[GitHub Features and Actions](https://github.com/TomasMcG/quiz-app/releases/tag/V6.0):**
   - Integrated GitHub features and actions to streamline project management.
 
 ## [Version 5]
 
-- **[Advanced Gradle Plugins](https://github.com/TomasMcG/quiz-app/releases/tag/v5.0):**
+- **[Advanced Gradle Plugins](https://github.com/TomasMcG/quiz-app/releases/tag/V5.0):**
   - Implemented advanced Gradle plugins for generating a KDoc website, a JAR file, and Jacoco code coverage.
 
 ## [Version 4]
