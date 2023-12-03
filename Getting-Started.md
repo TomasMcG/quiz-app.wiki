@@ -21,6 +21,6 @@ To try out the Quiz App, follow these steps:
    Replace `quiz-app.jar` with the actual name of your JAR file.
 
 4. **Need Help with the Command Line?**
-   - If you're not familiar with running commands in the command line, refer to the [Installation Page](link-to-installation-page) for detailed instructions.
+   - If you're not familiar with running commands in the command line, refer to the [Running the App](Running-the-App) for detailed instructions.
 
 Now you're ready to explore the Quiz App! If you encounter any issues during installation or have questions, check the installation page or reach out for assistance.
