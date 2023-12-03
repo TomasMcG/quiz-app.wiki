@@ -1,7 +1,41 @@
-Version 1: The app had the basic models and a non functional menu 
-Version 2: Has CRUD functionality for Rounds objects
-Version 3: Has CRUD functionality for Questions objects
-Version 4: Implemented the actual Quiz itself and improved on Rounds and Questions
-Version 5: Added advanced Gradle plugins for doing things such as generating a kdoc website, a jar file and jacoco code coverage
-Version 6: Added git hub features and actions for this project
-Version 7: Improved the quiz
+# Changelog
+
+All notable changes to the Quiz App will be documented in this file. The format is based on [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Version 7] - (Date)
+
+- **Improvements to the Quiz:**
+  - Enhanced and refined the quiz experience for a better user engagement.
+
+## [Version 6] - (Date)
+
+- **GitHub Features and Actions:**
+  - Integrated GitHub features and actions to streamline project management.
+
+## [Version 5] - (Date)
+
+- **Advanced Gradle Plugins:**
+  - Implemented advanced Gradle plugins for generating a KDoc website, a JAR file, and Jacoco code coverage.
+
+## [Version 4] - (Date)
+
+- **Quiz Implementation:**
+  - Added the actual Quiz functionality.
+  - Improved functionality and features of Rounds and Questions.
+
+## [Version 3] - (Date)
+
+- **CRUD Functionality for Questions:**
+  - Implemented CRUD functionality for Questions objects.
+
+## [Version 2] - (Date)
+
+- **CRUD Functionality for Rounds:**
+  - Added CRUD functionality for Rounds objects.
+
+## [Version 1] - (Date)
+
+- **Initial Release:**
+  - Basic models implemented.
+  - Non-functional menu introduced.
+
