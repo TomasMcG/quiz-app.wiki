@@ -1,4 +1,5 @@
 # Welcome to the quiz-app wiki!
+![Quiz image](https://github.com/TomasMcG/quiz-app/assets/54109449/e087d739-93e1-4dc7-9cc2-ca5bec1a56b6)
 ## What does the Quiz App do?
 
 -
