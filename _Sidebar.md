@@ -4,7 +4,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
-  - [Installation](Running the App)
+  - [Running the App](Running the App)
 - [Usage](Usage)
 - [FAQ](FAQ)
 - [Changelog](Changelog)
